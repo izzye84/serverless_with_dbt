@@ -31,5 +31,6 @@ wheels/
 my_dbt_project/target/
 my_dbt_project/logs/
 my_dbt_project/tutorial*
+my_dbt_project/.user*
 
 venv
